@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1
+
+- Keep DBM registration idempotent and retry failed LibSharedMedia registrations.
+
 ## 1.1.0
 - Other voice addons in the family wait while DBM plays your victory or defeat line.
 - The 'Job's done!' sound shared with Questie: Job's Done appears only once in LibSharedMedia.
