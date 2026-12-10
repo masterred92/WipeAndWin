@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.1.2
+- KennyShared 2.0.1: settings load safely after going back to an older version of the addon; saved data from a newer version no longer causes a Lua error on login.
+
 ## 1.1.1
 
 - Keep DBM registration idempotent and retry failed LibSharedMedia registrations.
