@@ -1,8 +1,8 @@
-## Interface: 16001
+## Interface: 16001, 16002
 ## Title: Wipe & Win Lines
 ## Notes: Boss and NPC voice lines for the DBM and BigWigs victory and wipe sounds. Uses sounds already in the game.
 ## Author: Kenny
-## Version: 1.1.2
+## Version: 1.1.3
 ## OptionalDeps: DBM-Core, BigWigs, LibSharedMedia-3.0
 ## X-DBM-VictoryPack: 1
 ## X-DBM-VictoryPack-GlobalName: WipeAndWin_AddVictory
